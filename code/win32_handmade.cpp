@@ -177,9 +177,9 @@ RenderPixels(Win32_buffer *Buffer, int X_Offset, int Y_Offset) {
    for(int Y = 0; Y < Height; Y++) 
    {
       uint32_t *Pixel = (uint32_t *)Row;
-      // Note that here the first pixel is blue, becuase of the little Endiane CPU architecture
+      // Note that here the first pixel is blue, becuase of the little-endian CPU architecture
       // 0 x xxRRGGBB -> Start the the least significant bit. 
-      
+   
       for (int X = 0; X < Width; X++) 
       {
          if ((((X + X_Offset) / 32) + ((Y + Y_Offset) / 32)) % 2 == 0)
